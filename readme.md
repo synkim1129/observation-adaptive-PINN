@@ -9,13 +9,17 @@ Vorticity and streamlines for both the baseline ("just") experiment and the expe
 
 ### Key Features
 
-•	**Real-time Data Integration**: Reflects observational data at every timestep, overcoming the periodic update limitations of traditional data assimilation.
+• **Continuous Observation Integration**
+Incorporates observational information directly at every simulation timestep, enabling dynamic state adjustment without relying on discrete update cycles.
 
-•	**AI-Based Loss Function**: Combines physical laws (Navier–Stokes equations) and observation errors into a single loss function, guiding the AI model to find a physically consistent solution.
+• **Physics-Constrained AI Framework**
+Integrates governing physical equations (Navier–Stokes) and observation constraints into a unified loss function, guiding the AI model toward physically consistent flow solutions.
 
-•	**Phase Lag Correction**: Through experiments with Kármán vortex streets, we demonstrate that the model accurately tracks phase shifts in observational data and dynamically corrects the phase of the entire field. This shows the potential to solve the persistent phase lag issue in traditional data assimilation systems.
+• **Global Phase Responsiveness**
+Using Kármán vortex street experiments, the model demonstrates the ability to reflect imposed phase shifts in observational data and adjust the global phase structure of the flow field in a stable and consistent manner.
 
-•	**Efficiency with Sparse Observations**: The model effectively controls the entire flow field using only ten sparse observation points, suggesting strong potential for real-time nowcasting applications.
+• **Effectiveness with Sparse Observations**
+Achieves global flow adjustment using fewer than ten sparse observation points, highlighting the framework’s potential for real-time environmental flow simulation and monitoring applications.
 
 ## Train Models (train_model/)
 
